@@ -1,0 +1,26 @@
+# ============================================================
+#  config.yaml — Locators, URLs, and Test Data
+# ============================================================
+
+app:
+  url: "https://parabank.parasoft.com/parabank/index.htm?ConnType=JDBC"
+  title: "ParaBank | Welcome | Online Banking"
+
+credentials:
+  username: "KD"
+  password: "Test@123"
+
+# ------------------------------------------------------------------
+# Self-Healing LLM settings (mirrors .env — used as fallback)
+# ------------------------------------------------------------------
+llm:
+  model: "gemini-2.0-flash"
+  timeout: 60
+
+# ------------------------------------------------------------------
+# Timeouts (milliseconds)
+# ------------------------------------------------------------------
+timeouts:
+  default: 10000
+  navigation: 30000
+  assertion: 5000

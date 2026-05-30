@@ -1,0 +1,20 @@
+# ============================================================
+#  Requirements — ParaBank Self-Healing Automation
+# ============================================================
+playwright>=1.44.0
+pytest>=8.2.0
+pytest-playwright>=0.5.0
+pytest-html>=4.1.1
+pytest-timeout>=2.3.1
+pytest-xdist>=3.5.0          # parallel execution
+python-dotenv>=1.0.1
+PyYAML>=6.0.1
+requests>=2.32.3             # HTTP utilities
+beautifulsoup4>=4.12.0       # DOM snapshot extraction for self-healing
+google-generativeai>=0.7.0   # Gemini SDK
+google-api-core>=2.19.0      # ResourceExhausted exception
+colorlog>=6.8.2              # coloured console logging
+Pillow>=10.3.0               # screenshot post-processing
+pandas>=2.2.2                # failed_locators.csv analytics
+tabulate>=0.9.0              # pretty console tables
+allure-pytest>=2.13.5        # Allure report (optional, see README)

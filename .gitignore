@@ -1,0 +1,48 @@
+# ============================================================
+#  .gitignore — ParaBank Automation
+# ============================================================
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+dist/
+build/
+wheels/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Environment / secrets
+.env
+*.env
+
+# Pytest / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Reports & artefacts (generated at runtime)
+reports/
+allure-results/
+allure-report/
+
+# Screenshots & logs (generated at runtime)
+screenshots/
+logs/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
